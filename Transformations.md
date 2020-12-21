@@ -1,8 +1,6 @@
-# Transformations
+Here is a list of transformations available in the config file.
 
-Here is a list of transformations availabel in the config file.
-
-## Literal Replace
+# Literal Replace
 
 _The most basic form of replacement._
 
@@ -14,7 +12,7 @@ Replaces each substring of the translation that matches the literal target seque
 The replacement proceeds from the beginning of the string to the end,
 for example, replacing `"aa"` with `"b"` in the string `"aaa"` will result in `"ba"` rather than `"ab"`.
 
-## Regex Replace
+# Regex Replace
 
 _Advanced replacement._
 
@@ -33,7 +31,7 @@ Given the regular expression `a*b`, the input `"aabfooaabfooabfoob"`, and the re
 with the `g` flag, this transformation would yield the string `"-foo-foo-foo-"`.
 Without the `g` flag, it would yield `"-fooaabfooabfoob"`.
 
-## `__asm__`
+# `__asm__`
 
 _You are a terrible person._
 
