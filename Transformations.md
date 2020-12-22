@@ -4,7 +4,7 @@ Here is a list of transformations available in the config file.
 
 _The most basic form of replacement._
 
-### Pattern: `(["'])(?<target>.+)\1->(["'])(?<replacement>.+)\3`
+### Pattern: `(["'])(?<target>.+)\1->(["'])(?<replacement>.*)\3`
 #### Examples: `'l'->'w'`, `"Iron"->"Gold"`
 
 Replaces each substring of the translation that matches the literal target sequence with the specified literal replacement sequence.
