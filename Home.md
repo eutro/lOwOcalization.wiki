@@ -10,8 +10,12 @@ The lOwOcalization config can be found in the `config/` folder relative to your 
 
 ## Forge
 
-The file is named `lowocalization.toml`, in the [Tom's Obvious Minimal Language](https://toml.io/) format
+The file is named `lowocalization.toml`, in the [Tom's Obvious Minimal Language](https://toml.io/) format.
+
+`TRANSFORMATIONS` is a list of strings that will be interpreted as [transformations](https://github.com/eutropius225/lOwOcalization/wiki/Transformations).
 
 ## Fabric
 
 The file is named `lowocalization.lowo`, in a [custom format](https://github.com/eutropius225/lOwOcalization/wiki/The-lowo-format), which apparently looks passable with Python highlighting.
+
+The file is a series of strings, that will be interpreted as [transformations](https://github.com/eutropius225/lOwOcalization/wiki/Transformations).
