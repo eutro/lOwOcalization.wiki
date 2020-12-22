@@ -14,4 +14,4 @@ The file is named `lowocalization.toml`, in the [Tom's Obvious Minimal Language]
 
 ## Fabric
 
-The file is named `lowocalization.lowo`, in a custom format, which apparently looks passable with Python highlighting.
+The file is named `lowocalization.lowo`, in a [custom format](https://github.com/eutropius225/lOwOcalization/wiki/The-lowo-format), which apparently looks passable with Python highlighting.
