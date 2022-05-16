@@ -31,11 +31,12 @@ Given the regular expression `a*b`, the input `"aabfooaabfooabfoob"`, and the re
 with the `g` flag, this transformation would yield the string `"-foo-foo-foo-"`.
 Without the `g` flag, it would yield `"-fooaabfooabfoob"`.
 
-# Stutter
+# Chanced
 
-_W-what?_
+_God **does** play dice!_
 
-### Pattern: `STUTTER: (?<chance>\d+)%`
-#### Example: `STUTTER: 30%`
+### Pattern: `(?<chance>\d+(\.\d+)?)% of the time, (?<pat>.+)`
+#### Example: `30% of the time, s/(^|\s)(\w)/$1$2-$2/g`
 
-Causes words to have a chance to be stuttered.
+The same as `pat`, but only `chance`% of the time. For global replacements, this chance is applied to each substitution individually, rather than for the transformation as a whole.
+
